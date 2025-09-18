@@ -1,0 +1,70 @@
+/* ViewLogs.css */
+.view-logs {
+  width:74vw;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  text-align: center;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+
+  
+}
+
+h1 {
+  color: #333;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.back-button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease-in-out, transform 0.2s;
+}
+
+.back-button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+.logs-list {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 60%;
+  margin: 20px auto;
+}
+
+h2 {
+  color: #444;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.log-item {
+  background: #e3f2fd;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+}
+
+.log-item:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.log-item p {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #333;
+}

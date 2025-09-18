@@ -1,0 +1,29 @@
+.manage-parking-slots {
+  padding: 20px;
+}
+
+.add-slot-form {
+  margin-bottom: 20px;
+}
+
+.add-slot-form input {
+  margin-right: 10px;
+  padding: 5px;
+}
+
+.slot-list {
+  margin-top: 20px;
+}
+
+.slot-item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.slot-item button {
+  margin-left: 10px;
+}
